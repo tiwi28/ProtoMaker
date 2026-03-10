@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nunito:wght@700;800;900&family=Space+Grotesk:wght@500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* ProtoMaker Brand Colors */
+  --maker-orange: #FF6B35;
+  --bright-yellow: #FFD23F;
+  --dark-ink: #1A1A2E;
+  
+  /* Secondary Colors */
+  --electric-blue: #3B82F6;
+  --success-green: #10B981;
+  --soft-coral: #FF8C69;
+  
+  /* Neutral Colors */
+  --cloud-white: #FAFBFC;
+  --soft-gray: #F3F4F6;
+  --medium-gray: #9CA3AF;
+  --dark-gray: #4B5563;
+  
+  /* Background Colors */
+  --warm-white: #FFFBF5;
+  --light-yellow: #FFF9E6;
+  --soft-orange: #FFF0E6;
+
+  /* shadcn/ui variables - updated for ProtoMaker */
+  --background: 0 0% 98%;
+  --foreground: 240 20% 14%;
+  --card: 0 0% 100%;
+  --card-foreground: 240 20% 14%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 240 20% 14%;
+  --primary: 17 100% 60%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 220 14% 96%;
+  --secondary-foreground: 240 20% 14%;
+  --muted: 220 14% 96%;
+  --muted-foreground: 220 9% 46%;
+  --accent: 45 100% 62%;
+  --accent-foreground: 240 20% 14%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 220 13% 91%;
+  --input: 220 13% 91%;
+  --ring: 17 100% 60%;
+  --radius: 0.75rem;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--cloud-white);
+  color: var(--dark-ink);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.font-display {
+  font-family: 'Nunito', sans-serif;
+}
+
+.font-label {
+  font-family: 'Space Grotesk', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--soft-gray);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--medium-gray);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--dark-gray);
+}
+
+/* Selection */
+::selection {
+  background: var(--maker-orange);
+  color: white;
+}
+
+/* Focus styles */
+*:focus-visible {
+  outline: 2px solid var(--maker-orange);
+  outline-offset: 2px;
+}
+
+/* Button hover transitions */
+button, a {
+  transition: all 0.2s ease;
+}
+
+/* Input autofill styling */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus,
+select:-webkit-autofill,
+select:-webkit-autofill:hover,
+select:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--dark-ink);
+  -webkit-box-shadow: 0 0 0px 1000px white inset;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Canvas styling for 3D */
+canvas {
+  display: block;
+}
+
+/* Utility classes */
+.border-3 {
+  border-width: 3px;
+}
+
+/* Gradient backgrounds */
+.bg-gradient-warm {
+  background: linear-gradient(135deg, var(--maker-orange) 0%, var(--bright-yellow) 100%);
+}
+
+.bg-gradient-soft {
+  background: linear-gradient(135deg, var(--soft-orange) 0%, var(--light-yellow) 100%);
+}
+
+/* Animation utilities */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(255, 107, 53, 0.3); }
+  50% { box-shadow: 0 0 40px rgba(255, 107, 53, 0.5); }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+@keyframes cursor-ring {
+  0% { transform: scale(1); opacity: 0.5; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+
+/* Responsive typography */
+@media (max-width: 640px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+/* Print styles */
+@media print {
+  body {
+    background: white;
+    color: black;
+  }
+}

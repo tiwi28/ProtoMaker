@@ -1,0 +1,11 @@
+<svg width="180" height="40" viewBox="0 0 180 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Hammer Icon -->
+  <rect x="4" y="8" width="14" height="4" rx="1" fill="#1A1A2E"/>
+  <rect x="4" y="18" width="10" height="4" rx="1" fill="#1A1A2E"/>
+  <rect x="4" y="28" width="12" height="4" rx="1" fill="#1A1A2E"/>
+  <!-- Screwdriver Icon -->
+  <rect x="22" y="8" width="4" height="32" rx="1" fill="#1A1A2E"/>
+  <rect x="30" y="8" width="4" height="20" rx="1" fill="#1A1A2E"/>
+  <!-- Wordmark -->
+  <text x="44" y="28" font-family="Nunito, sans-serif" font-size="22" font-weight="800" fill="#1A1A2E">ProtoMaker</text>
+</svg>

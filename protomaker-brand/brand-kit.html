@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProtoMaker Brand Kit</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nunito:wght@700;800;900&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --maker-orange: #FF6B35;
+            --bright-yellow: #FFD23F;
+            --dark-ink: #1A1A2E;
+            --electric-blue: #3B82F6;
+            --success-green: #10B981;
+            --soft-coral: #FF8C69;
+            --cloud-white: #FAFBFC;
+            --soft-gray: #F3F4F6;
+            --medium-gray: #9CA3AF;
+            --dark-gray: #4B5563;
+            --warm-white: #FFFBF5;
+            --light-yellow: #FFF9E6;
+            --soft-orange: #FFF0E6;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--cloud-white);
+            color: var(--dark-ink);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        header {
+            background: var(--dark-ink);
+            padding: 48px 0;
+            color: white;
+        }
+
+        h1 {
+            font-family: 'Nunito', sans-serif;
+            font-size: 48px;
+            font-weight: 900;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: var(--medium-gray);
+            font-size: 18px;
+        }
+
+        section {
+            padding: 64px 0;
+            border-bottom: 1px solid var(--soft-gray);
+        }
+
+        h2 {
+            font-family: 'Nunito', sans-serif;
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 32px;
+            color: var(--dark-ink);
+        }
+
+        h3 {
+            font-family: 'Nunito', sans-serif;
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        /* Logo Section */
+        .logo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .logo-card {
+            background: white;
+            border-radius: 16px;
+            padding: 32px;
+            border: 1px solid var(--soft-gray);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .logo-card.dark {
+            background: var(--dark-ink);
+        }
+
+        .logo-card h4 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            color: var(--medium-gray);
+        }
+
+        /* Color Palette */
+        .color-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 16px;
+        }
+
+        .color-swatch {
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--soft-gray);
+        }
+
+        .color-preview {
+            height: 100px;
+            display: flex;
+            align-items: flex-end;
+            padding: 12px;
+        }
+
+        .color-info {
+            background: white;
+            padding: 16px;
+        }
+
+        .color-name {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 4px;
+        }
+
+        .color-hex {
+            font-family: monospace;
+            font-size: 14px;
+            color: var(--medium-gray);
+        }
+
+        /* Typography */
+        .type-sample {
+            margin-bottom: 32px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid var(--soft-gray);
+        }
+
+        .type-sample:last-child {
+            border-bottom: none;
+        }
+
+        .type-label {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            color: var(--medium-gray);
+            margin-bottom: 12px;
+        }
+
+        .nunito { font-family: 'Nunito', sans-serif; }
+        .inter { font-family: 'Inter', sans-serif; }
+        .space { font-family: 'Space Grotesk', sans-serif; }
+
+        /* Buttons */
+        .button-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+
+        .btn {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            padding: 14px 28px;
+            border-radius: 12px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-primary {
+            background: var(--maker-orange);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 8px 20px rgba(255, 107, 53, 0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--dark-ink);
+            border: 2px solid var(--dark-ink);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(26, 26, 46, 0.05);
+        }
+
+        .btn-ghost {
+            background: transparent;
+            color: var(--medium-gray);
+        }
+
+        .btn-ghost:hover {
+            color: var(--dark-ink);
+        }
+
+        /* Cards */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 24px;
+            border: 1px solid var(--soft-gray);
+        }
+
+        .card-featured {
+            background: var(--soft-gray);
+            border-radius: 20px;
+            padding: 32px;
+        }
+
+        .card-title {
+            font-family: 'Nunito', sans-serif;
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .card-text {
+            font-size: 14px;
+            color: var(--dark-gray);
+        }
+
+        /* Spacing */
+        .spacing-demo {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .spacing-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .spacing-box {
+            background: var(--maker-orange);
+            border-radius: 4px;
+        }
+
+        .spacing-label {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+        }
+
+        /* Icons */
+        .icon-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+            gap: 24px;
+        }
+
+        .icon-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .icon-circle {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: var(--soft-gray);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .icon-label {
+            font-size: 11px;
+            color: var(--medium-gray);
+        }
+
+        footer {
+            padding: 48px 0;
+            text-align: center;
+            color: var(--medium-gray);
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>ProtoMaker Brand Kit</h1>
+            <p class="subtitle">Real Engineering for Kids — Visual Identity System</p>
+        </div>
+    </header>
+
+    <!-- Logo Section -->
+    <section>
+        <div class="container">
+            <h2>Logo Variations</h2>
+            <div class="logo-grid">
+                <div class="logo-card">
+                    <h4>Primary (Horizontal)</h4>
+                    <svg width="280" height="60" viewBox="0 0 400 80" fill="none">
+                        <g transform="translate(10, 10)">
+                            <path d="M28 0L32 0L34 8L38 8L42 2L46 4L44 12L48 14L54 8L58 12L52 18L54 22L62 20L64 24L56 28L56 32L64 36L62 40L54 38L52 42L58 48L54 52L48 46L44 48L46 56L42 58L38 52L34 52L32 60L28 60L26 52L22 52L18 58L14 56L16 48L12 46L6 52L2 48L8 42L6 38L-2 40L-4 36L4 32L4 28L-4 24L-2 20L6 22L8 18L2 12L6 8L12 14L16 12L14 4L18 2L22 8L26 8L28 0Z" 
+                                  fill="#FF6B35" transform="translate(4, 4) scale(0.9)"/>
+                            <circle cx="30" cy="30" r="12" fill="#FFD23F"/>
+                            <path d="M26 18L34 18L28 28L36 28L24 42L26 30L18 30L26 18Z" fill="#1A1A2E"/>
+                        </g>
+                        <text x="85" y="52" font-family="Nunito, sans-serif" font-weight="900" font-size="42" fill="#1A1A2E">Proto</text>
+                        <text x="195" y="52" font-family="Nunito, sans-serif" font-weight="900" font-size="42" fill="#FF6B35">Maker</text>
+                    </svg>
+                </div>
+                <div class="logo-card">
+                    <h4>Icon Only</h4>
+                    <svg width="80" height="80" viewBox="0 0 120 120" fill="none">
+                        <circle cx="60" cy="60" r="56" fill="#FFD23F"/>
+                        <path d="M56 8L64 8L68 24L76 24L84 12L92 16L88 32L96 36L108 24L116 32L104 44L108 52L124 48L128 56L112 64L112 72L128 80L124 88L108 84L104 92L116 104L108 112L96 100L88 104L92 120L84 124L76 112L68 112L64 128L56 128L52 112L44 112L36 124L28 120L32 104L24 100L12 112L4 104L16 92L12 84L-4 88L-8 80L8 72L8 64L-8 56L-4 48L12 52L16 44L4 32L12 24L24 36L32 32L28 16L36 12L44 24L52 24L56 8Z" 
+                              fill="#FF6B35" transform="translate(8, 8) scale(0.85)"/>
+                        <circle cx="60" cy="60" r="24" fill="#FFD23F"/>
+                        <path d="M52 36L68 36L56 56L72 56L48 84L52 60L36 60L52 36Z" fill="#1A1A2E"/>
+                    </svg>
+                </div>
+                <div class="logo-card dark">
+                    <h4 style="color: #9CA3AF;">White Version</h4>
+                    <svg width="280" height="60" viewBox="0 0 400 80" fill="none">
+                        <g transform="translate(10, 10)">
+                            <path d="M28 0L32 0L34 8L38 8L42 2L46 4L44 12L48 14L54 8L58 12L52 18L54 22L62 20L64 24L56 28L56 32L64 36L62 40L54 38L52 42L58 48L54 52L48 46L44 48L46 56L42 58L38 52L34 52L32 60L28 60L26 52L22 52L18 58L14 56L16 48L12 46L6 52L2 48L8 42L6 38L-2 40L-4 36L4 32L4 28L-4 24L-2 20L6 22L8 18L2 12L6 8L12 14L16 12L14 4L18 2L22 8L26 8L28 0Z" 
+                                  fill="#FFFFFF" transform="translate(4, 4) scale(0.9)"/>
+                            <circle cx="30" cy="30" r="12" fill="#FF6B35"/>
+                            <path d="M26 18L34 18L28 28L36 28L24 42L26 30L18 30L26 18Z" fill="#FFFFFF"/>
+                        </g>
+                        <text x="85" y="52" font-family="Nunito, sans-serif" font-weight="900" font-size="42" fill="#FFFFFF">ProtoMaker</text>
+                    </svg>
+                </div>
+                <div class="logo-card">
+                    <h4>Stacked/Vertical</h4>
+                    <svg width="120" height="140" viewBox="0 0 200 200" fill="none">
+                        <g transform="translate(50, 10)">
+                            <path d="M28 0L32 0L34 8L38 8L42 2L46 4L44 12L48 14L54 8L58 12L52 18L54 22L62 20L64 24L56 28L56 32L64 36L62 40L54 38L52 42L58 48L54 52L48 46L44 48L46 56L42 58L38 52L34 52L32 60L28 60L26 52L22 52L18 58L14 56L16 48L12 46L6 52L2 48L8 42L6 38L-2 40L-4 36L4 32L4 28L-4 24L-2 20L6 22L8 18L2 12L6 8L12 14L16 12L14 4L18 2L22 8L26 8L28 0Z" 
+                                  fill="#FF6B35" transform="translate(4, 4) scale(1.2)"/>
+                            <circle cx="30" cy="30" r="12" fill="#FFD23F" transform="scale(1.2) translate(-5, -5)"/>
+                            <path d="M26 18L34 18L28 28L36 28L24 42L26 30L18 30L26 18Z" fill="#1A1A2E" transform="scale(1.2) translate(-5, -5)"/>
+                        </g>
+                        <text x="100" y="130" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="900" font-size="32" fill="#1A1A2E">Proto</text>
+                        <text x="100" y="165" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="900" font-size="32" fill="#FF6B35">Maker</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Color Palette -->
+    <section>
+        <div class="container">
+            <h2>Color Palette</h2>
+            
+            <h3>Primary Colors</h3>
+            <div class="color-grid" style="margin-bottom: 48px;">
+                <div class="color-swatch">
+                    <div class="color-preview" style="background: #FF6B35;">
+                        <span style="color: white; font-size: 12px; font-weight: 600;">Maker Orange</span>
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Maker Orange</div>
+                        <div class="color-hex">#FF6B35</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background: #FFD23F;">
+                        <span style="color: #1A1A2E; font-size: 12px; font-weight: 600;">Bright Yellow</span>
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Bright Yellow</div>
+                        <div class="color-hex">#FFD23F</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background: #1A1A2E;">
+                        <span style="color: white; font-size: 12px; font-weight: 600;">Dark Ink</span>
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Dark Ink</div>
+                        <div class="color-hex">#1A1A2E</div>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Secondary Colors</h3>
+            <div class="color-grid" style="margin-bottom: 48px;">
+                <div class="color-swatch">
+                    <div class="color-preview" style="background: #3B82F6;">
+                        <span style="color: white; font-size: 12px; font-weight: 600;">Electric Blue</span>
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Electric Blue</div>
+                        <div class="color-hex">#3B82F6</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background: #10B981;">
+                        <span style="color: white; font-size: 12px; font-weight: 600;">Success Green</span>
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Success Green</div>
+                        <div class="color-hex">#10B981</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background: #FF8C69;">
+                        <span style="color: #1A1A2E; font-size: 12px; font-weight: 600;">Soft Coral</span>
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Soft Coral</div>
+                        <div class="color-hex">#FF8C69</div>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Neutral Colors</h3>
+            <div class="color-grid">
+                <div class="color-swatch">
+                    <div class="color-preview" style="background: #FAFBFC; border: 1px solid #E5E7EB;">
+                        <span style="color: #1A1A2E; font-size: 12px; font-weight: 600;">Cloud White</span>
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Cloud White</div>
+                        <div class="color-hex">#FAFBFC</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background: #F3F4F6;">
+                        <span style="color: #1A1A2E; font-size: 12px; font-weight: 600;">Soft Gray</span>
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Soft Gray</div>
+                        <div class="color-hex">#F3F4F6</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background: #9CA3AF;">
+                        <span style="color: white; font-size: 12px; font-weight: 600;">Medium Gray</span>
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Medium Gray</div>
+                        <div class="color-hex">#9CA3AF</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background: #4B5563;">
+                        <span style="color: white; font-size: 12px; font-weight: 600;">Dark Gray</span>
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Dark Gray</div>
+                        <div class="color-hex">#4B5563</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Typography -->
+    <section>
+        <div class="container">
+            <h2>Typography</h2>
+            
+            <div class="type-sample">
+                <div class="type-label">Nunito — Headings (700-900)</div>
+                <div class="nunito" style="font-size: 48px; font-weight: 900; line-height: 1.1; color: #1A1A2E;">
+                    Build real robots.
+                </div>
+                <div class="nunito" style="font-size: 32px; font-weight: 800; line-height: 1.2; margin-top: 16px; color: #FF6B35;">
+                    Real engineering for kids.
+                </div>
+            </div>
+
+            <div class="type-sample">
+                <div class="type-label">Inter — Body (400-600)</div>
+                <div class="inter" style="font-size: 18px; line-height: 1.6; max-width: 600px; color: #4B5563;">
+                    ProtoMaker is a monthly robotics kit subscription that delivers real engineering components to your door. Kids build, code, and learn through hands-on projects.
+                </div>
+            </div>
+
+            <div class="type-sample">
+                <div class="type-label">Space Grotesk — Labels (500-600)</div>
+                <div class="space" style="font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; color: #1A1A2E;">
+                    Subscribe • Build • Learn
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Buttons -->
+    <section>
+        <div class="container">
+            <h2>Buttons</h2>
+            <div class="button-grid">
+                <button class="btn btn-primary">Primary Button</button>
+                <button class="btn btn-secondary">Secondary Button</button>
+                <button class="btn btn-ghost">Ghost Button</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cards -->
+    <section>
+        <div class="container">
+            <h2>Cards</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <div class="card-title">Standard Card</div>
+                    <div class="card-text">Used for general content, features, and information blocks. White background with subtle border.</div>
+                </div>
+                <div class="card-featured">
+                    <div class="card-title">Featured Card</div>
+                    <div class="card-text">Used for highlighted content and pricing cards. Soft gray background, larger padding.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spacing -->
+    <section>
+        <div class="container">
+            <h2>Spacing System</h2>
+            <div class="spacing-demo">
+                <div class="spacing-item">
+                    <div class="spacing-box" style="width: 4px; height: 4px;"></div>
+                    <span class="spacing-label">xs — 4px</span>
+                </div>
+                <div class="spacing-item">
+                    <div class="spacing-box" style="width: 8px; height: 8px;"></div>
+                    <span class="spacing-label">sm — 8px</span>
+                </div>
+                <div class="spacing-item">
+                    <div class="spacing-box" style="width: 16px; height: 16px;"></div>
+                    <span class="spacing-label">md — 16px</span>
+                </div>
+                <div class="spacing-item">
+                    <div class="spacing-box" style="width: 24px; height: 24px;"></div>
+                    <span class="spacing-label">lg — 24px</span>
+                </div>
+                <div class="spacing-item">
+                    <div class="spacing-box" style="width: 32px; height: 32px;"></div>
+                    <span class="spacing-label">xl — 32px</span>
+                </div>
+                <div class="spacing-item">
+                    <div class="spacing-box" style="width: 48px; height: 48px;"></div>
+                    <span class="spacing-label">2xl — 48px</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Icons -->
+    <section>
+        <div class="container">
+            <h2>Icon Style</h2>
+            <p style="color: #6B7280; margin-bottom: 24px;">Use Lucide React for consistency. 24x24px, 2px stroke, rounded caps.</p>
+            <div class="icon-grid">
+                <div class="icon-item">
+                    <div class="icon-circle">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1A2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                    </div>
+                    <span class="icon-label">Clock</span>
+                </div>
+                <div class="icon-item">
+                    <div class="icon-circle">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1A2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                    <span class="icon-label">Check</span>
+                </div>
+                <div class="icon-item">
+                    <div class="icon-circle">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1A2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                        </svg>
+                    </div>
+                    <span class="icon-label">Settings</span>
+                </div>
+                <div class="icon-item">
+                    <div class="icon-circle">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1A2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="16" y1="13" x2="8" y2="13"/>
+                            <line x1="16" y1="17" x2="8" y2="17"/>
+                            <polyline points="10 9 9 9 8 9"/>
+                        </svg>
+                    </div>
+                    <span class="icon-label">File</span>
+                </div>
+                <div class="icon-item">
+                    <div class="icon-circle">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1A2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </div>
+                    <span class="icon-label">User</span>
+                </div>
+                <div class="icon-item">
+                    <div class="icon-circle">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1A2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="1" y="4" width="22" height="16" rx="2" ry="2"/>
+                            <line x1="1" y1="10" x2="23" y2="10"/>
+                        </svg>
+                    </div>
+                    <span class="icon-label">Credit Card</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© ProtoMaker. All rights reserved.</p>
+            <p style="margin-top: 8px; font-size: 12px;">Brand Kit v1.0</p>
+        </div>
+    </footer>
+</body>
+</html>

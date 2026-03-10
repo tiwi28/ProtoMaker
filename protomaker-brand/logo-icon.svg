@@ -1,0 +1,11 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="60" cy="60" r="56" fill="#FFD23F"/>
+  <!-- Outer gear -->
+  <path d="M56 8L64 8L68 24L76 24L84 12L92 16L88 32L96 36L108 24L116 32L104 44L108 52L124 48L128 56L112 64L112 72L128 80L124 88L108 84L104 92L116 104L108 112L96 100L88 104L92 120L84 124L76 112L68 112L64 128L56 128L52 112L44 112L36 124L28 120L32 104L24 100L12 112L4 104L16 92L12 84L-4 88L-8 80L8 72L8 64L-8 56L-4 48L12 52L16 44L4 32L12 24L24 36L32 32L28 16L36 12L44 24L52 24L56 8Z" 
+        fill="#FF6B35" transform="translate(8, 8) scale(0.85)"/>
+  <!-- Inner circle -->
+  <circle cx="60" cy="60" r="24" fill="#FFD23F"/>
+  <!-- Lightning bolt -->
+  <path d="M52 36L68 36L56 56L72 56L48 84L52 60L36 60L52 36Z" fill="#1A1A2E"/>
+</svg>

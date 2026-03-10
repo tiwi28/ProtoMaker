@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoboSpark Brand Kit</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nunito:wght@700;800;900&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --deep-navy: #1B1D3D;
+            --light-navy: #2A2E5F;
+            --sunset-yellow: #F6B93B;
+            --circuit-blue: #4FACFE;
+            --circuit-green: #00E5A8;
+            --circuit-pink: #FF6FA3;
+            --soft-lavender: #B8C0FF;
+            --gray-100: #F4F6FF;
+            --gray-200: #E2E5F5;
+            --gray-300: #9AA3C0;
+            --white: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--deep-navy);
+            color: var(--white);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        header {
+            padding: 48px 0;
+            border-bottom: 1px solid var(--light-navy);
+        }
+
+        h1 {
+            font-family: 'Nunito', sans-serif;
+            font-size: 48px;
+            font-weight: 900;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: var(--soft-lavender);
+            font-size: 18px;
+        }
+
+        section {
+            padding: 64px 0;
+            border-bottom: 1px solid var(--light-navy);
+        }
+
+        h2 {
+            font-family: 'Nunito', sans-serif;
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 32px;
+            color: var(--sunset-yellow);
+        }
+
+        h3 {
+            font-family: 'Nunito', sans-serif;
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: var(--white);
+        }
+
+        /* Logo Section */
+        .logo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .logo-card {
+            background: var(--light-navy);
+            border-radius: 18px;
+            padding: 32px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .logo-card.light {
+            background: var(--white);
+        }
+
+        .logo-card.light h4 {
+            color: var(--deep-navy);
+        }
+
+        .logo-card h4 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            color: var(--soft-lavender);
+        }
+
+        /* Color Palette */
+        .color-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 16px;
+        }
+
+        .color-swatch {
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .color-preview {
+            height: 100px;
+            display: flex;
+            align-items: flex-end;
+            padding: 12px;
+        }
+
+        .color-info {
+            background: var(--light-navy);
+            padding: 16px;
+        }
+
+        .color-name {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 4px;
+        }
+
+        .color-hex {
+            font-family: 'Space Mono', monospace;
+            font-size: 14px;
+            color: var(--soft-lavender);
+        }
+
+        /* Typography */
+        .type-sample {
+            margin-bottom: 32px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid var(--light-navy);
+        }
+
+        .type-sample:last-child {
+            border-bottom: none;
+        }
+
+        .type-label {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            color: var(--soft-lavender);
+            margin-bottom: 12px;
+        }
+
+        .nunito-sample {
+            font-family: 'Nunito', sans-serif;
+        }
+
+        .inter-sample {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .space-sample {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        /* Buttons */
+        .button-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+
+        .btn {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            padding: 14px 28px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-primary {
+            background: var(--sunset-yellow);
+            color: var(--deep-navy);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px) scale(1.02);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .btn-ghost {
+            background: transparent;
+            color: var(--soft-lavender);
+        }
+
+        .btn-ghost:hover {
+            color: var(--white);
+        }
+
+        /* Cards */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .card-large {
+            background: var(--white);
+            border-radius: 28px;
+            border: 3px solid var(--sunset-yellow);
+            padding: 32px;
+            color: var(--deep-navy);
+        }
+
+        .card-small {
+            background: var(--light-navy);
+            border-radius: 18px;
+            border: 2px solid var(--circuit-blue);
+            padding: 24px;
+        }
+
+        .card-title {
+            font-family: 'Nunito', sans-serif;
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .card-text {
+            font-size: 14px;
+            color: var(--soft-lavender);
+        }
+
+        .card-large .card-text {
+            color: var(--deep-navy);
+            opacity: 0.7;
+        }
+
+        /* Badges */
+        .badge-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .badge {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            padding: 6px 12px;
+            border-radius: 9999px;
+        }
+
+        .badge-yellow {
+            background: var(--sunset-yellow);
+            color: var(--deep-navy);
+        }
+
+        .badge-green {
+            background: var(--circuit-green);
+            color: var(--deep-navy);
+        }
+
+        .badge-blue {
+            background: var(--circuit-blue);
+            color: var(--deep-navy);
+        }
+
+        .badge-pink {
+            background: var(--circuit-pink);
+            color: var(--deep-navy);
+        }
+
+        .badge-outline {
+            background: transparent;
+            border: 1px solid var(--soft-lavender);
+            color: var(--soft-lavender);
+        }
+
+        /* Inputs */
+        .input-group {
+            max-width: 400px;
+            margin-bottom: 24px;
+        }
+
+        .input-label {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--soft-lavender);
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .input-field {
+            width: 100%;
+            background: var(--light-navy);
+            border: 2px solid transparent;
+            border-radius: 8px;
+            padding: 14px 16px;
+            color: var(--white);
+            font-size: 16px;
+            transition: border-color 0.2s ease;
+        }
+
+        .input-field::placeholder {
+            color: var(--gray-300);
+        }
+
+        .input-field:focus {
+            outline: none;
+            border-color: var(--sunset-yellow);
+        }
+
+        /* Do's and Don'ts */
+        .do-dont-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .do-dont-card {
+            background: var(--light-navy);
+            border-radius: 18px;
+            padding: 24px;
+        }
+
+        .do-dont-card.do {
+            border-left: 4px solid var(--circuit-green);
+        }
+
+        .do-dont-card.dont {
+            border-left: 4px solid var(--circuit-pink);
+        }
+
+        .do-dont-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 12px;
+        }
+
+        .do-dont-card.do .do-dont-title {
+            color: var(--circuit-green);
+        }
+
+        .do-dont-card.dont .do-dont-title {
+            color: var(--circuit-pink);
+        }
+
+        /* Social Templates */
+        .social-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 24px;
+        }
+
+        .social-template {
+            aspect-ratio: 1;
+            background: var(--light-navy);
+            border-radius: 18px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .social-template::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--circuit-blue), var(--circuit-green), var(--circuit-pink));
+        }
+
+        .social-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--sunset-yellow);
+            border-radius: 12px;
+            margin-bottom: 16px;
+        }
+
+        .social-title {
+            font-family: 'Nunito', sans-serif;
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .social-caption {
+            font-size: 12px;
+            color: var(--soft-lavender);
+        }
+
+        /* Footer */
+        footer {
+            padding: 48px 0;
+            text-align: center;
+            color: var(--soft-lavender);
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>RoboSpark Brand Kit</h1>
+            <p class="subtitle">Robotics STEM Kit Subscription — Visual Identity System</p>
+        </div>
+    </header>
+
+    <!-- Logo Section -->
+    <section>
+        <div class="container">
+            <h2>Logo Variations</h2>
+            <div class="logo-grid">
+                <div class="logo-card">
+                    <h4>Primary</h4>
+                    <svg width="200" height="48" viewBox="0 0 200 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Circuit R Icon -->
+                        <circle cx="20" cy="24" r="18" stroke="#F6B93B" stroke-width="3" fill="none"/>
+                        <circle cx="20" cy="24" r="6" fill="#F6B93B"/>
+                        <path d="M20 6V12M20 36V42M2 24H8M32 24H38" stroke="#F6B93B" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M32 12L28 16M12 32L8 36" stroke="#4FACFE" stroke-width="2" stroke-linecap="round"/>
+                        <!-- Wordmark -->
+                        <text x="48" y="32" font-family="Nunito" font-weight="800" font-size="24" fill="#FFFFFF">Robo</text>
+                        <text x="108" y="32" font-family="Nunito" font-weight="800" font-size="24" fill="#F6B93B">Spark</text>
+                    </svg>
+                </div>
+                <div class="logo-card light">
+                    <h4>Monochrome</h4>
+                    <svg width="200" height="48" viewBox="0 0 200 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="24" r="18" stroke="#1B1D3D" stroke-width="3" fill="none"/>
+                        <circle cx="20" cy="24" r="6" fill="#1B1D3D"/>
+                        <path d="M20 6V12M20 36V42M2 24H8M32 24H38" stroke="#1B1D3D" stroke-width="2" stroke-linecap="round"/>
+                        <text x="48" y="32" font-family="Nunito" font-weight="800" font-size="24" fill="#1B1D3D">RoboSpark</text>
+                    </svg>
+                </div>
+                <div class="logo-card">
+                    <h4>Inverted</h4>
+                    <svg width="200" height="48" viewBox="0 0 200 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="24" r="18" stroke="#FFFFFF" stroke-width="3" fill="none"/>
+                        <circle cx="20" cy="24" r="6" fill="#FFFFFF"/>
+                        <path d="M20 6V12M20 36V42M2 24H8M32 24H38" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+                        <text x="48" y="32" font-family="Nunito" font-weight="800" font-size="24" fill="#FFFFFF">RoboSpark</text>
+                    </svg>
+                </div>
+                <div class="logo-card light">
+                    <h4>Icon Only</h4>
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="24" cy="24" r="18" stroke="#F6B93B" stroke-width="3" fill="none"/>
+                        <circle cx="24" cy="24" r="6" fill="#F6B93B"/>
+                        <path d="M24 2V10M24 38V46M4 24H12M36 24H44" stroke="#F6B93B" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M38 10L32 16M16 32L10 38" stroke="#4FACFE" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Color Palette -->
+    <section>
+        <div class="container">
+            <h2>Color Palette</h2>
+            <h3>Primary Colors</h3>
+            <div class="color-grid" style="margin-bottom: 48px;">
+                <div class="color-swatch">
+                    <div class="color-preview" style="background: #1B1D3D;">
+                        <span style="color: white; font-size: 12px;">Deep Navy</span>
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Deep Navy</div>
+                        <div class="color-hex">#1B1D3D</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background: #F6B93B;">
+                        <span style="color: #1B1D3D; font-size: 12px; font-weight: 600;">Sunset Yellow</span>
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Sunset Yellow</div>
+                        <div class="color-hex">#F6B93B</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background: #FFFFFF;">
+                        <span style="color: #1B1D3D; font-size: 12px; font-weight: 600;">White</span>
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">White</div>
+                        <div class="color-hex">#FFFFFF</div>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Circuit Accents</h3>
+            <div class="color-grid" style="margin-bottom: 48px;">
+                <div class="color-swatch">
+                    <div class="color-preview" style="background: #4FACFE;">
+                        <span style="color: #1B1D3D; font-size: 12px; font-weight: 600;">Circuit Blue</span>
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Circuit Blue</div>
+                        <div class="color-hex">#4FACFE</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background: #00E5A8;">
+                        <span style="color: #1B1D3D; font-size: 12px; font-weight: 600;">Circuit Green</span>
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Circuit Green</div>
+                        <div class="color-hex">#00E5A8</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background: #FF6FA3;">
+                        <span style="color: #1B1D3D; font-size: 12px; font-weight: 600;">Circuit Pink</span>
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Circuit Pink</div>
+                        <div class="color-hex">#FF6FA3</div>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Neutral Colors</h3>
+            <div class="color-grid">
+                <div class="color-swatch">
+                    <div class="color-preview" style="background: #2A2E5F;">
+                        <span style="color: white; font-size: 12px;">Light Navy</span>
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Light Navy</div>
+                        <div class="color-hex">#2A2E5F</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background: #B8C0FF;">
+                        <span style="color: #1B1D3D; font-size: 12px; font-weight: 600;">Soft Lavender</span>
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Soft Lavender</div>
+                        <div class="color-hex">#B8C0FF</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background: #9AA3C0;">
+                        <span style="color: #1B1D3D; font-size: 12px; font-weight: 600;">Gray 300</span>
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Gray 300</div>
+                        <div class="color-hex">#9AA3C0</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Typography -->
+    <section>
+        <div class="container">
+            <h2>Typography</h2>
+            
+            <div class="type-sample">
+                <div class="type-label">Nunito — Headings (700-900)</div>
+                <div class="nunito-sample" style="font-size: 48px; font-weight: 900; line-height: 1.05;">
+                    Build real robots.
+                </div>
+                <div class="nunito-sample" style="font-size: 32px; font-weight: 800; line-height: 1.1; margin-top: 16px;">
+                    One kit at a time.
+                </div>
+            </div>
+
+            <div class="type-sample">
+                <div class="type-label">Inter — Body (400-500)</div>
+                <div class="inter-sample" style="font-size: 18px; line-height: 1.6; max-width: 600px;">
+                    A monthly STEM kit with hardware, lessons, and projects that grow with your child. Designed for ages 8-14.
+                </div>
+            </div>
+
+            <div class="type-sample">
+                <div class="type-label">Space Grotesk — Labels (500-600)</div>
+                <div class="space-sample" style="font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.14em;">
+                    KIT 01 • STEP 02 • SUBSCRIBE
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Buttons -->
+    <section>
+        <div class="container">
+            <h2>Buttons</h2>
+            <div class="button-grid">
+                <button class="btn btn-primary">Primary Button</button>
+                <button class="btn btn-secondary">Secondary Button</button>
+                <button class="btn btn-ghost">Ghost Button</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cards -->
+    <section>
+        <div class="container">
+            <h2>Cards</h2>
+            <div class="card-grid">
+                <div class="card-large">
+                    <div class="card-title">Large Card</div>
+                    <div class="card-text">Used for hero sections and featured content. White background with accent border.</div>
+                </div>
+                <div class="card-small">
+                    <div class="card-title">Small Card</div>
+                    <div class="card-text">Used for secondary content, features, and info blocks. Navy background.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Badges -->
+    <section>
+        <div class="container">
+            <h2>Badges</h2>
+            <div class="badge-grid">
+                <span class="badge badge-yellow">Most Popular</span>
+                <span class="badge badge-green">Active</span>
+                <span class="badge badge-blue">New</span>
+                <span class="badge badge-pink">Featured</span>
+                <span class="badge badge-outline">Pending</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inputs -->
+    <section>
+        <div class="container">
+            <h2>Form Inputs</h2>
+            <div class="input-group">
+                <label class="input-label">Email Address</label>
+                <input type="email" class="input-field" placeholder="parent@example.com">
+            </div>
+            <div class="input-group">
+                <label class="input-label">Child's Age</label>
+                <input type="number" class="input-field" placeholder="10">
+            </div>
+        </div>
+    </section>
+
+    <!-- Do's and Don'ts -->
+    <section>
+        <div class="container">
+            <h2>Do's and Don'ts</h2>
+            <div class="do-dont-grid">
+                <div class="do-dont-card do">
+                    <div class="do-dont-title">Do</div>
+                    <ul style="color: var(--soft-lavender); font-size: 14px; padding-left: 20px;">
+                        <li>Use plenty of whitespace</li>
+                        <li>Maintain consistent spacing</li>
+                        <li>Use accent colors sparingly</li>
+                        <li>Ensure sufficient contrast</li>
+                        <li>Keep layouts clean</li>
+                    </ul>
+                </div>
+                <div class="do-dont-card dont">
+                    <div class="do-dont-title">Don't</div>
+                    <ul style="color: var(--soft-lavender); font-size: 14px; padding-left: 20px;">
+                        <li>Use multiple accents per card</li>
+                        <li>Place text on busy backgrounds</li>
+                        <li>Stretch or distort the logo</li>
+                        <li>Use competing CTA colors</li>
+                        <li>Overload with decorations</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Templates -->
+    <section>
+        <div class="container">
+            <h2>Social Media Templates</h2>
+            <div class="social-grid">
+                <div class="social-template">
+                    <div class="social-icon"></div>
+                    <div class="social-title">Product Feature</div>
+                    <div class="social-caption">Showcase new kits</div>
+                </div>
+                <div class="social-template">
+                    <div class="social-icon" style="background: var(--circuit-green);"></div>
+                    <div class="social-title">Testimonial</div>
+                    <div class="social-caption">Share parent quotes</div>
+                </div>
+                <div class="social-template">
+                    <div class="social-icon" style="background: var(--circuit-blue);"></div>
+                    <div class="social-title">Announcement</div>
+                    <div class="social-caption">News and updates</div>
+                </div>
+                <div class="social-template">
+                    <div class="social-icon" style="background: var(--circuit-pink);"></div>
+                    <div class="social-title">Tip Tuesday</div>
+                    <div class="social-caption">Educational content</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© RoboSpark Labs. All rights reserved.</p>
+            <p style="margin-top: 8px; font-size: 12px;">Brand Kit v1.0</p>
+        </div>
+    </footer>
+</body>
+</html>

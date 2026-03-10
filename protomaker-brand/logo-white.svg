@@ -1,0 +1,14 @@
+<svg width="400" height="80" viewBox="0 0 400 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(10, 10)">
+    <path d="M28 0L32 0L34 8L38 8L42 2L46 4L44 12L48 14L54 8L58 12L52 18L54 22L62 20L64 24L56 28L56 32L64 36L62 40L54 38L52 42L58 48L54 52L48 46L44 48L46 56L42 58L38 52L34 52L32 60L28 60L26 52L22 52L18 58L14 56L16 48L12 46L6 52L2 48L8 42L6 38L-2 40L-4 36L4 32L4 28L-4 24L-2 20L6 22L8 18L2 12L6 8L12 14L16 12L14 4L18 2L22 8L26 8L28 0Z" 
+          fill="#FFFFFF" transform="translate(4, 4) scale(0.9)"/>
+    <circle cx="30" cy="30" r="12" fill="#FF6B35"/>
+    <path d="M26 18L34 18L28 28L36 28L24 42L26 30L18 30L26 18Z" fill="#FFFFFF"/>
+  </g>
+  <text x="85" y="52" font-family="Nunito, sans-serif" font-weight="900" font-size="42" fill="#FFFFFF">
+    ProtoMaker
+  </text>
+  <text x="85" y="68" font-family="Space Grotesk, sans-serif" font-weight="500" font-size="10" fill="#FFFFFF" letter-spacing="0.15em" opacity="0.7">
+    REAL ENGINEERING FOR KIDS
+  </text>
+</svg>
